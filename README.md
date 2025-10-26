@@ -1,16 +1,20 @@
-## Hi, I'm Suat Alikoch 👋
+# Hi there, I'm Suat Alikoch 👋
 
-<!--
-**suatalikoch/suatalikoch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Computer and Software Engineering** student at the **Technical University of Sofia**.  
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- **Programming Languages:** C, C++, C#, Java, Python, JavaScript, TypeScript  
+- **Frontend:** React, Tailwind CSS, Next.js  
+- **Backend:** Node.js, Express, PostgreSQL  
+- **Tools & Platforms:** Git, GitHub, Docker, VS Code, Visual Studio, Intellij Idea, PyCharm
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Currently Learning
+- Advanced web development with React & Next.js  
+- Full-stack project architecture & deployment  
+- Mobile app development (iOS & Android)  
+
+## 📫 How to Reach Me
+- GitHub: [github.com/suatalikoch](https://github.com/SuatAlikoch)  
+- Email: *suat.alikoch@gmail.com*  
+
+---
